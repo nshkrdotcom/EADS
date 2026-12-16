@@ -1,4 +1,3 @@
-Follow this format to run commands and change files, since Windsurf project is hosted in WSL2-Ubuntu VM on Windows 10 Host Desktop:
+From the repository root, run Linux commands directly in WSL. From a Windows terminal, use this form:
 
-C:\Windows
-> wsl ls -la /home/home/projects/github/nshkrdotcom/EADS
+> wsl ls -la .
